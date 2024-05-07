@@ -1,13 +1,13 @@
-# Provide a unique experience
+## Provide a unique experience
 
-# Ignore situation
+## Ignore situation
 
-# Be inconsistent/innovative
+## Be inconsistent/innovative
 
-# Take control
+## Take control
 
-# Offer the best possible solution
+## Offer the best possible solution
 
-# Priotitise identity
+## Priotitise identity
 
-# Add nonsense
+## Add nonsense
